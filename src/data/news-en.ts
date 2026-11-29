@@ -31,6 +31,20 @@ export const newsEn: Record<string, EnglishNews> = {
     officialLabel: 'Read the official release',
     officialUrl: 'https://lne.st/2026/09/12/lvns-space/',
   },
+  '2026-11-01-daigo-fujita-origin': {
+    title: 'An Interview with Daigo Fujita: The Origins of LVNS SPACE PROJECT and Why We Use Space for Earth',
+    description: 'From Leave a Nest’s Space Education Project in 2008 to a space laboratory open to all: Daigo Fujita reflects on the roots of LVNS SPACE PROJECT and its purpose on Earth.',
+    tags: ['Interview', 'LVNS SPACE PROJECT'],
+    paragraphs: [
+      'In 2008, Leave a Nest launched the Space Education Project, giving children the chance to grow and study seeds that had spent time aboard the International Space Station (ISS). No one knew exactly how the plants would grow. That uncertainty made the project a genuine research experience for the children.',
+      'The initiative was Japan’s first attempt by a private company to use paid space aboard the ISS Japanese Experiment Module, Kibo, for educational purposes. Daigo Fujita helped start the project, bringing Leave a Nest’s belief that the next generation should encounter real research into space.',
+      'Children compared space-flown seeds with seeds kept on Earth, while researchers, companies, and other adults became excited participants in the same challenge. Because seeds grow and pass on to the next generation, the work could extend beyond a one-time event; space soybeans, for example, have continued to be cultivated locally and used in products.',
+      'The experience created two lasting assets: practical knowledge of the process required to send materials to space, and relationships with companies and young people interested in space, built over more than a decade. As opportunities for private-sector space use have expanded, more people can take part, and new challenges have emerged that can become the basis for new industries.',
+      'Fujita’s goal is to create a space laboratory that anyone can use, regardless of age or background. Rather than separating education, research, and industry, the project brings companies and the next generation into the same process of asking questions, conducting research, and applying what they learn.',
+      'Space is also a way to better understand Earth. Looking at forests, oceans, and disasters from above can help us address challenges here at home. Fujita sees space as a place where people can discuss the future on equal terms across generations and nations, while also recognizing our responsibility to address issues such as orbital debris, light pollution, and biological contamination.',
+      'For Fujita, the purpose of going to space is ultimately “for the sake of Earth.” By conducting research in space and viewing Earth from a new perspective, LVNS SPACE PROJECT aims to create knowledge and technology that support life and a more sustainable future on Earth.',
+    ],
+  },
   '2026-11-20-outsense-operating-partner': {
     title: 'OUTSENSE Joins LVNS SPACE PROJECT as an Operating Partner',
     description: 'OUTSENSE has joined LVNS SPACE PROJECT as an operating partner.',
@@ -46,9 +60,9 @@ export const newsEn: Record<string, EnglishNews> = {
 
 export function getEnglishNews(post: { id: string; data: { title: string; description: string; tags: string[] } }): EnglishNews {
   return newsEn[post.id] ?? {
-    title: post.data.title,
-    description: post.data.description,
-    tags: post.data.tags,
-    paragraphs: ['This news article is currently available in Japanese. An English translation will be added soon.'],
+    title: 'News update',
+    description: 'Details for this announcement are not yet available in English.',
+    tags: ['News'],
+    paragraphs: ['An English translation of this news article is being prepared. Please check back soon.'],
   };
 }
