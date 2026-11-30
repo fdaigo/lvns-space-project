@@ -4,6 +4,7 @@
   --blue: #172a88;
   --blue-dark: #171c61;
   --purple: #601986;
+  --lne-red: #e60012;
   --lavender: #a59eca;
   --black: #171c61;
   --ink: #282a59;
@@ -667,3 +668,9 @@ button { font: inherit; }
   height: auto !important;
   object-fit: contain !important;
 }
+
+
+/* Partner category colors requested for the TEAM directory. */
+.partner-tag--partner { color: var(--white); border-color: var(--purple); background: var(--purple); }
+.partner-tag--knowledge { color: var(--blue); border-color: var(--blue); background: transparent; }
+.partner-tag--ventures { color: var(--lne-red); border-color: var(--lne-red); background: transparent; }

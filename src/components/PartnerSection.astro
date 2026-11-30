@@ -53,6 +53,100 @@ const partners: Partner[] = [
     website: 'https://spacenome.jp/',
   },
   {
+    id: 'outsense',
+    name: isEnglish ? 'OUTSENSE Inc.' : '株式会社OUTSENSE',
+    spaceRole: isEnglish ? 'Applies origami engineering to deployable structures for space.' : '折り工学を応用し、宇宙で使う展開構造物を開発します。',
+    logo: '/images/partners/outsense.png',
+    category: isEnglish ? 'Operating Partner' : '運営パートナー',
+    intro: isEnglish
+      ? 'OUTSENSE applies origami engineering to structural challenges in space, architecture, and manufacturing.'
+      : '折り工学を起点に、宇宙・建築・製造分野の構造課題に取り組む企業です。',
+    involvement: isEnglish
+      ? 'As an operating partner, OUTSENSE participates in the planning and operation of LVNS SPACE PROJECT.'
+      : '運営パートナーとして、LVNS SPACE PROJECTの企画・運営に参画します。',
+    website: 'https://outsense.jp/',
+    lVenturesUrl: 'https://ventures.lne.st/ventures/outsense/',
+  },
+  {
+    id: 'pittan',
+    name: isEnglish ? 'PITTAN, Inc.' : '株式会社PITTAN',
+    spaceRole: isEnglish ? 'Proposed a compact modular analyzer using trace components obtained from the human body.' : 'ヒトから得られる微量成分を活用して、小型ユニット式の分析装置を開発する構想です。',
+    logo: '/images/partners/pittan.jpg',
+    category: isEnglish ? 'Operating Partner' : '運営パートナー',
+    intro: isEnglish
+      ? 'PITTAN’s SpaLCe team proposed “Eki-kuro 5.0: Evolution of ultra-compact liquid chromatography” at S-Booster 2022, receiving the Sony Group Award and NEDO Award.'
+      : 'S-Booster 2022では、PITTANの「SpaLCe」チームが「えきくろ5.0〜超小型液体クロマトグラフィーの進化〜」を提案し、ソニーグループ賞・NEDO賞を受賞しました。',
+    involvement: isEnglish
+      ? 'As an operating partner, PITTAN participates in the planning and operation of LVNS SPACE PROJECT.'
+      : '運営パートナーとして、LVNS SPACE PROJECTの企画・運営に参画します。',
+    website: 'https://www.pittan.life/',
+    sourceUrl: 'https://www8.cao.go.jp/space/s-net/s-booster/2022/s-booster_link.html',
+  },
+  {
+    id: 'saisei-lab',
+    name: isEnglish ? 'SAISEI LAB Inc.' : 'サイセイラボ株式会社',
+    spaceRole: isEnglish
+      ? 'Connects longevity research and nanoparticle technology with health research in space and on Earth.'
+      : '老化研究とナノ粒子技術の知見を生かし、宇宙と地上の健康研究をつなぎます。',
+    logo: '/images/partners/saisei-lab.png',
+    category: isEnglish ? 'Operating Partner' : '運営パートナー',
+    intro: isEnglish
+      ? 'A Tokyo University of Science-origin longevity technology venture, Saisei Lab develops and sells longevity-related products, conducts nanoparticle research, and provides contract research. It was formerly Regenesome Inc.'
+      : '東京科学大学発のロンジェビティテックベンチャー。ロンジェビティ関連商品の企画・開発・販売、ナノ粒子の研究開発、受託研究を行います。前身はリジェネソーム株式会社です。',
+    involvement: isEnglish
+      ? 'As an operating partner, Saisei Lab brings its longevity research expertise to space research and helps advance the development of the research laboratory and the application of its findings.'
+      : '運営パートナーとして、老化研究・ロンジェビティの知見を宇宙での研究開発に活かし、宇宙の研究所づくりと成果の社会実装を推進します。',
+    website: 'https://saiseilab.com/',
+    formerWebsiteUrl: 'https://regenesome.com/',
+    sourceUrl: 'https://prtimes.jp/main/html/rd/p/000000161.000140650.html',
+    sourceLabel: isEnglish
+      ? 'Company name change announcement (Regenesome Inc.)'
+      : 'リジェネソーム株式会社からの商号変更のお知らせ',
+  },
+  {
+    id: 'errai',
+    name: isEnglish ? 'ERRAI Corporation' : 'エルライ株式会社',
+    spaceRole: isEnglish ? 'Develops ETCC gamma-ray imaging technology for applications including space.' : 'ETCC技術でガンマ線を可視化し、宇宙分野への応用に取り組みます。',
+    logo: '/images/partners/errai.jpg',
+    category: isEnglish ? 'Operating Partner' : '運営パートナー',
+    intro: isEnglish
+      ? 'A Kyoto University-origin deep-tech company developing and commercializing ETCC, a gamma-ray camera that visualizes gamma rays in a manner analogous to an optical camera.'
+      : '京都大学発の技術企業。光学カメラのようにガンマ線をとらえる完全可視化ガンマ線カメラ「ETCC」の研究開発・社会実装を進めています。',
+    involvement: isEnglish
+      ? 'As an operating partner, ERRAI joins the planning and operation of LVNS SPACE PROJECT and helps advance the mission to build a research laboratory in space.'
+      : '運営パートナーとして、LVNS SPACE PROJECTの企画・運営に参画し、「宇宙に研究所をつくる」ミッションの実現をともに目指します。',
+    website: 'https://errai.co.jp/',
+  },
+  {
+    id: 'hasetora',
+    name: isEnglish ? 'Hasetora Spinning Co., Ltd.' : '長谷虎紡績株式会社',
+    spaceRole: isEnglish ? 'Applies textile expertise to materials designed for the space environment.' : '繊維技術を活かし、宇宙環境で機能する素材を開発します。',
+    logo: '/images/partners/hasetora-spinning.png',
+    category: isEnglish ? 'Development Partner' : '開発パートナー',
+    knowledgeCoreUrl: 'https://lne.st/2026/04/28/iknc/',
+    intro: isEnglish
+      ? 'Founded in 1887, Hasetora Spinning is a textile manufacturer working across yarn, spinning, and fabric technologies.'
+      : '1887年創業の紡績・繊維メーカー。繊維素材と紡績・撚糸・織編の技術を軸にものづくりに取り組んでいます。',
+    involvement: isEnglish
+      ? 'As a development partner, Hasetora is working with the project to develop smart textiles that function in the space environment.'
+      : '開発パートナーとして、宇宙環境で機能するスマートテキスタイルの共同開発に取り組みます。',
+    website: 'https://hasetora.co.jp/',
+  },
+  {
+    id: 'minato-rocket',
+    name: isEnglish ? 'Minato Rocket Co., Ltd.' : 'みなとロケット株式会社',
+    spaceRole: isEnglish ? 'Develops rockets and launch services for access to space.' : 'ロケット開発と打ち上げサービスで、宇宙への輸送を担います。',
+    logo: '/images/partners/minato-rocket.png',
+    category: isEnglish ? 'Platform Partner' : 'プラットフォームパートナー',
+    intro: isEnglish
+      ? 'Minato Rocket is developing hybrid rockets and space transportation services, including launch services for rockets and satellites.'
+      : 'ハイブリッドロケットによる宇宙輸送サービスや、ロケット・人工衛星の打ち上げサービス、宇宙輸送システムの開発に取り組む企業です。',
+    involvement: isEnglish
+      ? 'As a Platform Partner, Minato Rocket connects the project with space transportation and launch opportunities.'
+      : 'プラットフォームパートナーとして、宇宙への輸送・打ち上げ機会を通じ、研究開発と宇宙環境をつなぐ役割を担います。',
+    website: 'https://minatorocket.com/',
+  },
+  {
     id: 'elevation-space',
     name: isEnglish ? 'ElevationSpace Inc.' : '株式会社ElevationSpace',
     spaceRole: isEnglish ? 'Develops spacecraft and return systems for experiments conducted in orbit.' : '宇宙機と回収技術で、軌道上実験を地上へつなぎます。',
@@ -150,100 +244,6 @@ const partners: Partner[] = [
     website: 'https://jmf.co.jp/',
     lVenturesUrl: 'https://ventures.lne.st/ventures/japan-moss-factory/',
   },
-  {
-    id: 'minato-rocket',
-    name: isEnglish ? 'Minato Rocket Co., Ltd.' : 'みなとロケット株式会社',
-    spaceRole: isEnglish ? 'Develops rockets and launch services for access to space.' : 'ロケット開発と打ち上げサービスで、宇宙への輸送を担います。',
-    logo: '/images/partners/minato-rocket.png',
-    category: isEnglish ? 'Platform Partner' : 'プラットフォームパートナー',
-    intro: isEnglish
-      ? 'Minato Rocket is developing hybrid rockets and space transportation services, including launch services for rockets and satellites.'
-      : 'ハイブリッドロケットによる宇宙輸送サービスや、ロケット・人工衛星の打ち上げサービス、宇宙輸送システムの開発に取り組む企業です。',
-    involvement: isEnglish
-      ? 'As a Platform Partner, Minato Rocket connects the project with space transportation and launch opportunities.'
-      : 'プラットフォームパートナーとして、宇宙への輸送・打ち上げ機会を通じ、研究開発と宇宙環境をつなぐ役割を担います。',
-    website: 'https://minatorocket.com/',
-  },
-  {
-    id: 'outsense',
-    name: isEnglish ? 'OUTSENSE Inc.' : '株式会社OUTSENSE',
-    spaceRole: isEnglish ? 'Applies origami engineering to deployable structures for space.' : '折り工学を応用し、宇宙で使う展開構造物を開発します。',
-    logo: '/images/partners/outsense.png',
-    category: isEnglish ? 'Operating Partner' : '運営パートナー',
-    intro: isEnglish
-      ? 'OUTSENSE applies origami engineering to structural challenges in space, architecture, and manufacturing.'
-      : '折り工学を起点に、宇宙・建築・製造分野の構造課題に取り組む企業です。',
-    involvement: isEnglish
-      ? 'As an operating partner, OUTSENSE participates in the planning and operation of LVNS SPACE PROJECT.'
-      : '運営パートナーとして、LVNS SPACE PROJECTの企画・運営に参画します。',
-    website: 'https://outsense.jp/',
-    lVenturesUrl: 'https://ventures.lne.st/ventures/outsense/',
-  },
-  {
-    id: 'pittan',
-    name: isEnglish ? 'PITTAN, Inc.' : '株式会社PITTAN',
-    spaceRole: isEnglish ? 'Proposed a compact modular analyzer using trace components obtained from the human body.' : 'ヒトから得られる微量成分を活用して、小型ユニット式の分析装置を開発する構想です。',
-    logo: '/images/partners/pittan.jpg',
-    category: isEnglish ? 'Operating Partner' : '運営パートナー',
-    intro: isEnglish
-      ? 'PITTAN’s SpaLCe team proposed “Eki-kuro 5.0: Evolution of ultra-compact liquid chromatography” at S-Booster 2022, receiving the Sony Group Award and NEDO Award.'
-      : 'S-Booster 2022では、PITTANの「SpaLCe」チームが「えきくろ5.0〜超小型液体クロマトグラフィーの進化〜」を提案し、ソニーグループ賞・NEDO賞を受賞しました。',
-    involvement: isEnglish
-      ? 'As an operating partner, PITTAN participates in the planning and operation of LVNS SPACE PROJECT.'
-      : '運営パートナーとして、LVNS SPACE PROJECTの企画・運営に参画します。',
-    website: 'https://www.pittan.life/',
-    sourceUrl: 'https://www8.cao.go.jp/space/s-net/s-booster/2022/s-booster_link.html',
-  },
-  {
-    id: 'saisei-lab',
-    name: isEnglish ? 'SAISEI LAB Inc.' : 'サイセイラボ株式会社',
-    spaceRole: isEnglish
-      ? 'Connects longevity research and nanoparticle technology with health research in space and on Earth.'
-      : '老化研究とナノ粒子技術の知見を生かし、宇宙と地上の健康研究をつなぎます。',
-    logo: '/images/partners/saisei-lab.png',
-    category: isEnglish ? 'Operating Partner' : '運営パートナー',
-    intro: isEnglish
-      ? 'A Tokyo University of Science-origin longevity technology venture, Saisei Lab develops and sells longevity-related products, conducts nanoparticle research, and provides contract research. It was formerly Regenesome Inc.'
-      : '東京科学大学発のロンジェビティテックベンチャー。ロンジェビティ関連商品の企画・開発・販売、ナノ粒子の研究開発、受託研究を行います。前身はリジェネソーム株式会社です。',
-    involvement: isEnglish
-      ? 'As an operating partner, Saisei Lab brings its longevity research expertise to space research and helps advance the development of the research laboratory and the application of its findings.'
-      : '運営パートナーとして、老化研究・ロンジェビティの知見を宇宙での研究開発に活かし、宇宙の研究所づくりと成果の社会実装を推進します。',
-    website: 'https://saiseilab.com/',
-    formerWebsiteUrl: 'https://regenesome.com/',
-    sourceUrl: 'https://prtimes.jp/main/html/rd/p/000000161.000140650.html',
-    sourceLabel: isEnglish
-      ? 'Company name change announcement (Regenesome Inc.)'
-      : 'リジェネソーム株式会社からの商号変更のお知らせ',
-  },
-  {
-    id: 'errai',
-    name: isEnglish ? 'ERRAI Corporation' : 'エルライ株式会社',
-    spaceRole: isEnglish ? 'Develops ETCC gamma-ray imaging technology for applications including space.' : 'ETCC技術でガンマ線を可視化し、宇宙分野への応用に取り組みます。',
-    logo: '/images/partners/errai.jpg',
-    category: isEnglish ? 'Operating Partner' : '運営パートナー',
-    intro: isEnglish
-      ? 'A Kyoto University-origin deep-tech company developing and commercializing ETCC, a gamma-ray camera that visualizes gamma rays in a manner analogous to an optical camera.'
-      : '京都大学発の技術企業。光学カメラのようにガンマ線をとらえる完全可視化ガンマ線カメラ「ETCC」の研究開発・社会実装を進めています。',
-    involvement: isEnglish
-      ? 'As an operating partner, ERRAI joins the planning and operation of LVNS SPACE PROJECT and helps advance the mission to build a research laboratory in space.'
-      : '運営パートナーとして、LVNS SPACE PROJECTの企画・運営に参画し、「宇宙に研究所をつくる」ミッションの実現をともに目指します。',
-    website: 'https://errai.co.jp/',
-  },
-  {
-    id: 'hasetora',
-    name: isEnglish ? 'Hasetora Spinning Co., Ltd.' : '長谷虎紡績株式会社',
-    spaceRole: isEnglish ? 'Applies textile expertise to materials designed for the space environment.' : '繊維技術を活かし、宇宙環境で機能する素材を開発します。',
-    logo: '/images/partners/hasetora-spinning.png',
-    category: isEnglish ? 'Development Partner' : '開発パートナー',
-    knowledgeCoreUrl: 'https://lne.st/2026/04/28/iknc/',
-    intro: isEnglish
-      ? 'Founded in 1887, Hasetora Spinning is a textile manufacturer working across yarn, spinning, and fabric technologies.'
-      : '1887年創業の紡績・繊維メーカー。繊維素材と紡績・撚糸・織編の技術を軸にものづくりに取り組んでいます。',
-    involvement: isEnglish
-      ? 'As a development partner, Hasetora is working with the project to develop smart textiles that function in the space environment.'
-      : '開発パートナーとして、宇宙環境で機能するスマートテキスタイルの共同開発に取り組みます。',
-    website: 'https://hasetora.co.jp/',
-  },
 ];
 
 const organizer: Partner = {
@@ -300,6 +300,13 @@ const tagGuide = isEnglish
       { tag: '知識中核企業', copy: '地域に根ざし、知識をつないで新たな価値を共創する企業です。', url: 'https://lne.st/2026/04/28/iknc/' },
       { tag: 'L-VENTURES', copy: 'L-VENTURES掲載企業を示すタグで、プロジェクト参画を示すものではありません。' },
     ];
+const partnerTagClass = (tag: string) => {
+  if (tag === 'L-VENTURES') return 'partner-tag partner-tag--ventures';
+  if (tag === (isEnglish ? 'Knowledge-Centered Company' : '知識中核企業')) return 'partner-tag partner-tag--knowledge';
+  if ([isEnglish ? 'Operating Partner' : '運営パートナー', isEnglish ? 'Development Partner' : '開発パートナー', isEnglish ? 'Platform Partner' : 'プラットフォームパートナー'].includes(tag)) return 'partner-tag partner-tag--partner';
+  return 'partner-tag';
+};
+
 ---
 
 <section class="partner section-gray" id="partner" aria-labelledby="team-title">
@@ -309,7 +316,7 @@ const tagGuide = isEnglish
     <p class="partner__context">{labels.context}</p>
     <div class="partner-tag-guide" aria-label={isEnglish ? 'Tag descriptions' : 'タグの説明'}>
       {tagGuide.map((item) => (
-        <p class="partner-tag-guide__row"><span class={item.tag === 'L-VENTURES' ? 'partner-tag partner-tag--ventures' : 'partner-tag'}>{item.url ? <a href={item.url} target="_blank" rel="noreferrer">{item.tag}</a> : item.tag}</span><span>{item.copy}</span></p>
+        <p class="partner-tag-guide__row"><span class={partnerTagClass(item.tag)}>{item.url ? <a href={item.url} target="_blank" rel="noreferrer">{item.tag}</a> : item.tag}</span><span>{item.copy}</span></p>
       ))}
     </div>
     <div class="partner-grid partner-grid--unified">
@@ -318,9 +325,9 @@ const tagGuide = isEnglish
         return (
           <article class="partner-card" data-partner={partner.id}>
             <div class="partner-card__tags" aria-label={isEnglish ? 'Company tags' : '企業タグ'}>
-              {partner.category && <span class="partner-tag">{partner.category}</span>}
+              {partner.category && <span class={partnerTagClass(partner.category)}>{partner.category}</span>}
               {partner.knowledgeCoreUrl && (
-                <a class="partner-tag" href={partner.knowledgeCoreUrl} target="_blank" rel="noreferrer">
+                <a class="partner-tag partner-tag--knowledge" href={partner.knowledgeCoreUrl} target="_blank" rel="noreferrer">
                   {isEnglish ? 'Knowledge-Centered Company' : '知識中核企業'}
                 </a>
               )}
