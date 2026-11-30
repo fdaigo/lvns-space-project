@@ -56,6 +56,18 @@ export const newsEn: Record<string, EnglishNews> = {
     officialLabel: 'Learn about OUTSENSE',
     officialUrl: 'https://ventures.lne.st/ventures/outsense/',
   },
+  '2026-11-30-errai-operating-partner': {
+    title: 'ERRAI Corporation Joins LVNS SPACE PROJECT as an Operating Partner',
+    description: 'ERRAI Corporation has joined LVNS SPACE PROJECT as an operating partner.',
+    tags: ['Release', 'Partner'],
+    paragraphs: [
+      'LVNS SPACE PROJECT welcomes ERRAI Corporation as a new operating partner.',
+      'Based in Kyoto, ERRAI develops and provides ETCC, a gamma-ray camera that visualizes gamma rays in a manner analogous to an optical camera. The company identifies space, lunar resource development, and nuclear fusion among its application fields.',
+      'As an operating partner, ERRAI joins the planning and operation of the project, helping advance our mission to build a research laboratory in space.',
+    ],
+    officialLabel: 'Visit ERRAI’s official website',
+    officialUrl: 'https://errai.co.jp/',
+  },
 };
 
 export function getEnglishNews(post: { id: string; data: { title: string; description: string; tags: string[] } }): EnglishNews {
