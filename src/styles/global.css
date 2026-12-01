@@ -674,3 +674,24 @@ button { font: inherit; }
 .partner-tag--partner { color: var(--white); border-color: var(--purple); background: var(--purple); }
 .partner-tag--knowledge { color: var(--blue); border-color: var(--blue); background: transparent; }
 .partner-tag--ventures { color: var(--lne-red); border-color: var(--lne-red); background: transparent; }
+
+
+/* Header aligned with the LVNS Water Cycle Project navigation. */
+@media (min-width: 901px) {
+  .site-header__inner { width: min(calc(100% - 60px), 1430px); }
+  .site-logo { width: min(420px, 40vw); }
+  .site-nav { gap: clamp(12px, 1.6vw, 22px); font-size: 14px; letter-spacing: .04em; }
+  .site-nav__language { margin-left: 0; padding: 7px 12px !important; border: 0; color: var(--white); background: var(--blue); font-size: 14px; font-style: normal; letter-spacing: .02em; }
+  .site-nav__language:hover { color: var(--white); background: var(--blue-dark); }
+}
+
+@media (max-width: 900px) {
+  .site-header { height: 76px; }
+  .site-header__inner { width: calc(100% - 44px); }
+  .site-logo { width: min(235px, calc(100% - 70px)); }
+  .menu-button { display: block; }
+  .site-nav { position: absolute; top: 76px; right: 0; left: 0; display: none; flex-direction: column; align-items: flex-end; gap: 0; padding: 20px 22px 28px; background: rgba(255,255,255,.97); text-align: right; }
+  .site-header.menu-open .site-nav { display: flex; }
+  .site-nav a { padding: 7px 0; }
+  .site-nav__language { align-self: flex-end; margin: 8px 0 0; padding: 7px 12px !important; }
+}
