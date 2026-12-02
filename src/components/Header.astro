@@ -89,7 +89,7 @@ const navigation = isEnglish
     };
 
     setMenuOpen(false);
-    menuButton.addEventListener('click', () => setMenuOpen(panel.hidden));
+    menuButton.addEventListener('click', () => setMenuOpen(panel.hidden === true));
     panel.querySelectorAll('a').forEach((link) => {
       link.addEventListener('click', () => {
         if (!desktopLayout.matches) setMenuOpen(false);
