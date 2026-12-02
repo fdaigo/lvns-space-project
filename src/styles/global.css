@@ -271,6 +271,15 @@ button { font: inherit; }
 .contact__button span { font-size: 21px; }
 .contact__button:hover { color: var(--black); background: var(--white); }
 
+.project-leader { padding: clamp(78px, 9vw, 132px) 0; }
+.project-leader__heading { margin-bottom: clamp(38px, 5vw, 60px); text-align: center; }
+.project-leader__layout { display: grid; width: min(960px, calc(100% - 100px)); grid-template-columns: minmax(240px, .72fr) minmax(0, 1.28fr); gap: clamp(40px, 7vw, 92px); align-items: start; margin: 0 auto; }
+.project-leader__portrait { width: 100%; aspect-ratio: 1; border: 1px solid var(--line); object-fit: cover; object-position: center 36%; }
+.project-leader__copy h3 { margin: 10px 0 22px; color: var(--blue-dark); font-size: clamp(26px, 3vw, 36px); font-weight: 500; line-height: 1.4; }
+.project-leader__role { margin: 0; color: var(--purple); font-size: 14px; font-weight: 600; line-height: 1.8; }
+.project-leader__copy > p:not(.project-leader__role) { margin: 0 0 18px; color: var(--ink); font-size: 14px; line-height: 2; }
+.project-leader__copy > p:last-child { margin-bottom: 0; }
+
 .site-footer { padding: 58px 0; background: var(--white); }
 .site-footer__inner { width: min(var(--content-width), calc(100% - 100px)); margin: 0 auto; display: flex; align-items: end; justify-content: space-between; gap: 40px; }
 .site-logo--footer { width: 280px; }
@@ -441,6 +450,13 @@ button { font: inherit; }
   .partner-note { padding: 25px 22px; }
   .contact { min-height: 360px; }
   .contact__inner { padding-top: 70px; }
+  .project-leader { padding: 78px 0 86px; }
+  .project-leader__heading { margin-bottom: 34px; }
+  .project-leader__layout { width: calc(100% - 44px); grid-template-columns: minmax(0, 1fr); gap: 30px; }
+  .project-leader__portrait { width: min(100%, 390px); margin: 0 auto; }
+  .project-leader__role { font-size: 13px; }
+  .project-leader__copy h3 { margin-bottom: 18px; font-size: 28px; }
+  .project-leader__copy > p:not(.project-leader__role) { font-size: 13px; }
   .site-footer__inner { align-items: start; flex-direction: column; gap: 30px; }
   .site-logo--footer { width: 235px; }
   .footer-meta { text-align: left; }
