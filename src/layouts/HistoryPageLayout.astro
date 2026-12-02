@@ -3,7 +3,6 @@ import BaseLayout from './BaseLayout.astro';
 
 const { frontmatter } = Astro.props;
 const lang = frontmatter.lang ?? 'ja';
-const isEnglish = lang === 'en';
 ---
 
 <BaseLayout title={frontmatter.title} description={frontmatter.description} lang={lang}>
@@ -14,7 +13,6 @@ const isEnglish = lang === 'en';
         <p class="history-hero__title"><span>H</span>istory</p>
         <p class="history-hero__subtitle">{frontmatter.title}</p>
       </div>
-      <a class="language-tab" href={isEnglish ? '/history/' : '/en/history/'} lang={isEnglish ? 'ja' : 'en'}>{isEnglish ? '日本語' : 'English'}</a>
     </header>
 
     <nav class="history-breadcrumb content-inner" aria-label="Breadcrumb">

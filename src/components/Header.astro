@@ -3,8 +3,8 @@ import { getLocalizedPath, type Locale } from '../utils/i18n';
 
 const { lang = 'ja' } = Astro.props as { lang?: Locale };
 const isEnglish = lang === 'en';
-const languagePath = getLocalizedPath(Astro.url.pathname, isEnglish ? 'ja' : 'en');
-const hasPageLanguageTab = ['/', '/en/', '/history/', '/en/history/'].includes(Astro.url.pathname);
+const japanesePath = getLocalizedPath(Astro.url.pathname, 'ja');
+const englishPath = getLocalizedPath(Astro.url.pathname, 'en');
 const navigation = isEnglish
   ? [
       { href: '/en/#news', label: 'News' },
@@ -29,29 +29,83 @@ const navigation = isEnglish
 <header class="site-header">
   <div class="site-header__inner">
     <a class="site-logo" href={isEnglish ? '/en/' : '/'} aria-label={isEnglish ? 'LVNS SPACE PROJECT home' : 'LVNS SPACE PROJECT ホーム'}>
-      <img src="/images/brand/lvns-space-project-logo.png?v=20261127" alt="LVNS SPACE PROJECT" width="432" height="55" />
+      <picture>
+        <source
+          media="(max-width: 1023px)"
+          srcset="/images/brand/lvns-space-project-logo-stacked.png"
+          width="1232"
+          height="415"
+        />
+        <img
+          src="/images/brand/lvns-space-project-logo.png?v=20261127"
+          alt="LVNS SPACE PROJECT"
+          width="432"
+          height="55"
+        />
+      </picture>
     </a>
 
-    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label={isEnglish ? 'Open menu' : 'メニューを開く'}>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span class="sr-only">{isEnglish ? 'Open menu' : 'メニューを開く'}</span>
+    <button
+      class="menu-button"
+      id="site-menu-button"
+      type="button"
+      aria-expanded="false"
+      aria-controls="site-navigation"
+      aria-label={isEnglish ? 'Open menu' : 'メニューを開く'}
+      data-label-open={isEnglish ? 'Open menu' : 'メニューを開く'}
+      data-label-close={isEnglish ? 'Close menu' : 'メニューを閉じる'}
+    >
+      <span class="menu-button__icon" aria-hidden="true"><span></span><span></span><span></span></span>
     </button>
 
-    <nav class="site-nav" id="site-navigation" aria-label={isEnglish ? 'Main navigation' : 'メインナビゲーション'}>
-      {navigation.map((item) => <a href={item.href}>{item.label}</a>)}
-      {!hasPageLanguageTab && <a class="site-nav__language" href={languagePath} lang={isEnglish ? 'ja' : 'en'}>{isEnglish ? '日本語' : 'English'}</a>}
-    </nav>
+    <div class="site-header__panel" id="site-navigation">
+      <nav class="site-nav" aria-label={isEnglish ? 'Main navigation' : 'メインナビゲーション'}>
+        {navigation.map((item) => <a href={item.href}>{item.label}</a>)}
+      </nav>
+      <nav class="language-switch" aria-label={isEnglish ? 'Language' : '言語切替'}>
+        <a href={japanesePath} lang="ja" aria-current={!isEnglish ? 'page' : undefined}>Japanese</a>
+        <a href={englishPath} lang="en" aria-current={isEnglish ? 'page' : undefined}>English</a>
+      </nav>
+    </div>
   </div>
 </header>
 
 <script>
-  const header = document.querySelector('.site-header');
-  const menuButton = document.querySelector<HTMLButtonElement>('.menu-button');
+  const header = document.querySelector<HTMLElement>('.site-header');
+  const menuButton = document.querySelector<HTMLButtonElement>('#site-menu-button');
+  const panel = document.querySelector<HTMLElement>('#site-navigation');
 
-  menuButton?.addEventListener('click', () => {
-    const isOpen = header?.classList.toggle('menu-open') ?? false;
-    menuButton.setAttribute('aria-expanded', String(isOpen));
-  });
+  if (header && menuButton && panel) {
+    const desktopLayout = window.matchMedia('(min-width: 1024px)');
+    const openLabel = menuButton.dataset.labelOpen ?? 'Open menu';
+    const closeLabel = menuButton.dataset.labelClose ?? 'Close menu';
+
+    const setMenuOpen = (open: boolean) => {
+      const expanded = !desktopLayout.matches && open;
+      header.classList.toggle('menu-open', expanded);
+      panel.hidden = !desktopLayout.matches && !expanded;
+      menuButton.setAttribute('aria-expanded', String(expanded));
+      menuButton.setAttribute('aria-label', expanded ? closeLabel : openLabel);
+    };
+
+    setMenuOpen(false);
+    menuButton.addEventListener('click', () => setMenuOpen(panel.hidden));
+    panel.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        if (!desktopLayout.matches) setMenuOpen(false);
+      });
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && !desktopLayout.matches && !panel.hidden) {
+        setMenuOpen(false);
+        menuButton.focus();
+      }
+    });
+    document.addEventListener('pointerdown', (event) => {
+      if (!desktopLayout.matches && !panel.hidden && !header.contains(event.target as Node)) {
+        setMenuOpen(false);
+      }
+    });
+    desktopLayout.addEventListener('change', () => setMenuOpen(false));
+  }
 </script>
