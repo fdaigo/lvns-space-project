@@ -722,3 +722,54 @@ button { font: inherit; }
   .language-switch { display: grid; flex: 0 0 auto; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding-top: 12px; border-top: 1px solid var(--line); }
   .language-switch a { width: auto; min-width: 44px; height: auto; min-height: 44px; }
 }
+
+@media (max-width: 760px) {
+  body { font-size: 16.32px; }
+  .hero__content { width: calc(100% - 32px); }
+  .hero__title-panel h1 { font-size: clamp(25.6px, 5.12vw, 40px); }
+  .hero__headline { font-size: clamp(32px, 10.5vw, 52.5px); line-height: 1.06; }
+  .hero__tagline { font-size: clamp(29px, 7.36vw, 40px); }
+  .section-title,
+  .approach-detail__process .section-title,
+  .approach-detail__examples .section-title,
+  .project-detail__steps .section-title,
+  .project-detail__team .section-title { font-size: clamp(40px, 8.96vw, 50px); }
+  .vision__label { font-size: clamp(22px, 4.88vw, 25px); }
+  .vision__lead { font-size: clamp(22px, 5.48vw, 28px); }
+  .vision__body { font-size: 16.32px; }
+  .about__question { font-size: clamp(24px, 5.48vw, 28px); }
+  .about-copy { font-size: 16.32px; }
+  .approach__subtitle { font-size: 16px; }
+  .approach__intro { font-size: 16px; }
+  .approach-card__description { font-size: 14.4px; }
+  .approach-detail__lead,
+  .approach-explainer__header > p:last-child,
+  .approach-explainer__stage > p { font-size: 14.4px; }
+  .approach-detail__copy h1 { font-size: clamp(30px, 8vw, 35px); }
+  .approach-detail__closing > .content-inner > p { font-size: 23px; }
+  .approach-node__copy h3 { font-size: 19.2px; }
+  .approach-node__catch,
+  .approach-node__description { font-size: 14.4px; }
+  .approach-overview__mission strong { font-size: 21px; }
+  .news-card h3 { font-size: 14.72px; }
+  .news-card p,
+  .partner__context { font-size: 16px; }
+  .partner__lead { font-size: 16px; }
+  .partner-card__name { font-size: 14.4px; }
+  .partner-card__summary { font-size: 14.4px; }
+  .partner-organizer__summary { font-size: 14.4px; }
+  .partner-dialog__copy { font-size: 15px; }
+  .project-feature__copy h3 { font-size: 27px; }
+  .project-feature__catch { font-size: 16px; }
+  .project-feature__copy > p:not(.project-feature__number):not(.project-feature__english):not(.project-feature__catch) { font-size: 14.4px; }
+  .project-detail__copy h1 { font-size: clamp(30px, 8vw, 35px); }
+  .project-detail__summary,
+  .project-detail__team-intro { font-size: 14.4px; }
+  .project-step__copy h3 { font-size: 20px; }
+  .project-step__copy > p,
+  .project-team-card > p:last-child { font-size: 14.4px; }
+  .project-leader__role,
+  .project-leader__copy > p:not(.project-leader__role) { font-size: 14.4px; }
+  .contact__inner > p:not(.eyebrow) { font-size: 16px; }
+}
+
