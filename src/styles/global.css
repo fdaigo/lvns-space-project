@@ -832,3 +832,20 @@ button { font: inherit; }
   .language-switch a[aria-current='page'] { text-decoration: underline 2px; text-underline-offset: 4px; }
 }
 @media (prefers-reduced-motion: reduce) { .menu-button__icon span { transition: none; } }
+
+/* Match the project headers while keeping the supplied logo images intact. */
+.site-header .site-logo { flex: 0 1 auto; min-width: 0; max-width: 40vw; }
+.site-header .site-logo picture { max-width: 100%; }
+.site-header .site-logo img { width: auto; height: 72px; max-width: 100%; object-fit: contain; }
+.site-header__inner { padding-left: 16px; }
+.language-switch a[aria-current='page'] { text-decoration: underline 2px; text-underline-offset: 4px; }
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .site-header__inner { padding-left: 10px; }
+  .site-header .site-logo { max-width: min(34vw, 400px); }
+  .site-header .site-logo img { height: 60px; }
+}
+@media (max-width: 1023px) {
+  .site-header__inner { padding-left: 8px; padding-right: 16px; }
+  .site-header .site-logo { max-width: min(60vw, 240px); }
+  .site-header .site-logo img { width: auto; height: 60px; max-width: 100%; }
+}
