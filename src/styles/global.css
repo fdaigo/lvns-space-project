@@ -815,3 +815,20 @@ button { font: inherit; }
 @media(max-width:767px){.site-header,.site-header__inner{height:72px;min-height:72px}.site-logo img{width:auto;height:44px;max-width:min(60vw,240px)}.menu-button{border:1px solid #d9d9d9;border-radius:6px;background:#fff}}
 
 .hero .scroll-cue { display:none; }
+
+/* Shared mobile navigation across LVNS project sites. */
+@media (max-width: 1023px) {
+  .menu-button { height: 44px; padding: 0; border: 1px solid #d9d9d9; border-radius: 6px; background: #fff; color: #333; }
+  .menu-button__icon { position: relative; display: block; width: 22px; height: 2px; }
+  .menu-button__icon span { position: absolute; left: 0; width: 22px; height: 2px; background: currentColor; transition: transform .15s ease, opacity .15s ease; }
+  .menu-button__icon span:first-child { transform: translateY(-7px); }
+  .menu-button__icon span:last-child { transform: translateY(7px); }
+  .menu-open .menu-button__icon span:first-child { transform: rotate(45deg); }
+  .menu-open .menu-button__icon span:nth-child(2) { opacity: 0; }
+  .menu-open .menu-button__icon span:last-child { transform: rotate(-45deg); }
+  .site-header__panel { padding: 14px 18px 18px; gap: 12px; border: 1px solid #d9d9d9; border-radius: 4px; background: #fff; box-shadow: 0 12px 24px rgb(0 0 0 / 12%); }
+  .site-nav a { min-height: 44px; padding: 8px 0; font: italic 600 15.2px/1.4 'Open Sans', sans-serif; letter-spacing: .04em; color: #222; }
+  .language-switch { margin-top: 8px; }
+  .language-switch a[aria-current='page'] { text-decoration: underline 2px; text-underline-offset: 4px; }
+}
+@media (prefers-reduced-motion: reduce) { .menu-button__icon span { transition: none; } }
