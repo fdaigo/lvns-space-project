@@ -849,3 +849,11 @@ button { font: inherit; }
   .site-header .site-logo { max-width: min(60vw, 240px); }
   .site-header .site-logo img { width: auto; height: 60px; max-width: 100%; }
 }
+
+@media (max-width: 1023px) {
+  .site-header .site-header__panel { border-radius: 12px; }
+  .site-header .site-nav a:last-child { border-bottom: 0; }
+  .site-header .language-switch { border-top: 1px solid #d9d9d9; }
+  .site-header .menu-button:focus:not(:focus-visible) { outline: none; }
+  .site-header .menu-button:focus-visible { outline: 2px solid var(--purple); outline-offset: 3px; }
+}
