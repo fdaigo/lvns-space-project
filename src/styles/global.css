@@ -67,13 +67,14 @@ button { font: inherit; }
 .section-title { margin: 0; font-family: 'Jost', sans-serif; font-size: clamp(50px, 7vw, 91px); font-style: italic; font-weight: 500; line-height: 1.05; letter-spacing: .02em; }
 .section-title--light { color: var(--white); }
 
-.vision { padding: clamp(64px, 8vw, 116px) 0 clamp(80px, 10vw, 150px); text-align: center; }
-.vision__label { margin: 0; color: var(--blue); font-family: 'Open Sans', sans-serif; font-size: clamp(25px, 3vw, 32px); font-style: italic; font-weight: 600; letter-spacing: .14em; line-height: 1.4; }
-.vision__lead { margin: 18px 0 0; color: var(--blue-dark); font-size: clamp(25px, 3.5vw, 40px); font-weight: 700; line-height: 1.55; }
-.vision__label--mission { margin-top: clamp(48px, 6vw, 76px); }
-.vision__lead--mission { margin-top: 18px; }
-.vision__body { width: min(700px, 100%); margin: 0 auto; text-align: left; font-size: 15px; }
-.vision__body p { margin: 0 0 22px; }
+.vision { padding: clamp(58px, 10vw, 128px) 0; background: #f4fbfe; text-align: center; }
+.vision .content-inner { width: min(calc(100% - 50px), 1360px); }
+.vision__label { margin: 0; color: #007ac5; font-family: 'Open Sans', sans-serif; font-size: clamp(24px, 2.5vw, 32px); font-style: italic; font-weight: 700; letter-spacing: .14em; line-height: 1.4; }
+.vision__lead { margin: 16px 0 0; color: #21469a; font-size: clamp(1.65rem, 1.15rem + 1.8vw, 2.5rem); font-weight: 700; line-height: 1.5; text-wrap: balance; }
+.vision__label--mission { margin-top: clamp(40px, 5vw, 64px); }
+.vision__lead--mission { font-size: clamp(1.4rem, 1.05rem + 1.4vw, 2.15rem); }
+.vision__body { width: min(960px, 100%); margin: clamp(42px, 5vw, 64px) auto 0; color: #333; text-align: left; font-size: 16.32px; font-weight: 600; line-height: 2; }
+.vision__body p { margin: 0 0 18px; }
 
 .about { position: relative; overflow: hidden; padding: 132px 0 125px; background: #f7f7fc; }
 .about__heading { text-align: center; }
@@ -380,10 +381,13 @@ button { font: inherit; }
   .hero__organizer strong { font-size: 23.2px; }
   .hero__headline { font-size: clamp(35px, 9vw, 52px); line-height: 1.12; }
   .hero__tagline { margin-top: 22px; font-size: clamp(29px, 7.5vw, 40px); line-height: 1.08; }
-  .vision, .about, .approach, .news-section, .partner { padding-top: 86px; padding-bottom: 90px; }
-  .vision__label { font-size: 25px; }
-  .vision__lead { margin-top: 18px; font-size: clamp(22px, 5.5vw, 28px); }
-  .vision__label--mission { margin-top: 43px; }
+  .about, .approach, .news-section, .partner { padding-top: 86px; padding-bottom: 90px; }
+  .vision .content-inner { width: calc(100% - 32px); }
+  .vision__label { font-size: 24px; }
+  .vision__lead { margin-top: 16px; font-size: clamp(1.65rem, 1.15rem + 1.8vw, 2.5rem); }
+  .vision__label--mission { margin-top: 40px; }
+  .vision__lead--mission { font-size: clamp(1.4rem, 1.05rem + 1.4vw, 2.15rem); }
+  .vision__body { font-size: 16.32px; }
   .about__question { margin-top: 22px; font-size: 24px; }
   .about-layout { display: flex; flex-direction: column; gap: 0; margin-top: 45px; }
   .about-visual { order: -1; width: 100%; margin: -15px 0 38px; }
