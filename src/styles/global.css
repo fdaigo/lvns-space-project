@@ -252,6 +252,15 @@ button { font: inherit; }
 .partner-organizer__logo:hover img { transform: scale(1.035); }
 .partner-organizer__logo:focus-visible { outline: 3px solid var(--purple); outline-offset: 3px; }
 .partner-organizer__name { margin: 0; color: var(--blue-dark); font-size: 20px; font-weight: 500; line-height: 1.5; }
+.team-leaders { display: grid; width: min(1080px, 100%); grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 34px; margin: 0 auto 64px; }
+.team-leader { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 22px; align-content: start; padding: 28px 0; border-top: 1px solid var(--line); }
+.team-leader__portrait { width: 104px; height: 104px; border: 1px solid var(--line); border-radius: 50%; object-fit: cover; object-position: center 35%; }
+.team-leader__copy { min-width: 0; }
+.team-leader__role { margin: 0 0 5px; color: var(--purple); font-family: 'Open Sans', sans-serif; font-size: 12px; font-style: italic; font-weight: 700; letter-spacing: .08em; }
+.team-leader__copy h3 { margin: 0; color: var(--blue-dark); font-size: 20px; font-weight: 600; line-height: 1.45; }
+.team-leader__title { margin: 5px 0 14px; color: #555; font-size: 12px; font-weight: 600; line-height: 1.75; }
+.team-leader__copy > p:not(.team-leader__role):not(.team-leader__title) { margin: 0 0 12px; color: #45455a; font-size: 12px; line-height: 1.85; }
+.team-leader__copy > p:last-child { margin-bottom: 0; }
 .partner-dialog { width: min(620px, calc(100% - 32px)); max-width: none; max-height: min(84vh, 720px); padding: 0; overflow: auto; color: var(--ink); border: 1px solid var(--line); background: var(--white); box-shadow: 0 24px 80px rgba(14, 18, 55, .25); }
 .partner-dialog::backdrop { background: rgba(13, 17, 54, .66); backdrop-filter: blur(3px); }
 .partner-dialog__panel { position: relative; padding: clamp(28px, 6vw, 52px); text-align: left; }
@@ -452,6 +461,12 @@ button { font: inherit; }
   .partner-organizer__name { font-size: 18px; }
   .partner-dialog__copy { font-size: 14px; }
   .partner-note { padding: 25px 22px; }
+  .team-leaders { grid-template-columns: 1fr; gap: 4px; margin-bottom: 45px; }
+  .team-leader { grid-template-columns: 88px minmax(0, 1fr); gap: 16px; padding: 22px 0; }
+  .team-leader__portrait { width: 88px; height: 88px; }
+  .team-leader__copy h3 { font-size: 18px; }
+  .team-leader__title { font-size: 11px; }
+  .team-leader__copy > p:not(.team-leader__role):not(.team-leader__title) { font-size: 12px; }
   .contact { min-height: 360px; }
   .contact__inner { padding-top: 70px; }
   .project-leader { padding: 78px 0 86px; }
